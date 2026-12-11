@@ -1,0 +1,20 @@
+  {
+  "name": "Révis'Exam PWA — Examens Blancs",
+  "short_name": "Révis'Exam",
+  "description": "Générateur d'examens blancs chronométrés à partir de photos et PDF, calibré par niveau scolaire.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%234f46e5'/%3E%3Cpath d='M160 144h192a24 24 0 0 1 24 24v176a24 24 0 0 1-24 24H160a24 24 0 0 1-24-24V168a24 24 0 0 1 24-24z' fill='none' stroke='%23ffffff' stroke-width='28'/%3E%3Cpath d='M196 220h120M196 276h84' stroke='%23ffffff' stroke-width='28' stroke-linecap='round'/%3E%3Ccircle cx='356' cy='356' r='68' fill='%2310b981'/%3E%3Cpath d='M328 356l18 18 38-38' fill='none' stroke='%23ffffff' stroke-width='22' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+  }
